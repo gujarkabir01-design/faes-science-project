@@ -23,11 +23,11 @@ export function SafeImage({
       <div
         role="img"
         aria-label={alt}
-        className={`flex flex-col items-center justify-center bg-[#f8f9fa] text-[#1a0dab] ${className}`}
+        className={`flex flex-col items-center justify-center bg-[#f8fafc] text-[#1d4ed8] ${className}`}
       >
         <FlaskConical className={iconOnly ? 'h-4 w-4' : 'h-7 w-7 mb-2 opacity-80'} strokeWidth={1.75} />
         {!iconOnly && fallbackLabel && (
-          <span className="px-4 text-center text-xs font-medium text-[#5f6368]">
+          <span className="px-4 text-center text-xs font-medium text-[#64748b]">
             {fallbackLabel}
           </span>
         )}

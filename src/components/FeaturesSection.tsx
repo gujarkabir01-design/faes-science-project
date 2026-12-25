@@ -1,10 +1,9 @@
-import { BookOpen, FlaskConical, HelpCircle, Laptop, Lightbulb } from 'lucide-react';
+import { BookOpen, ExternalLink, FlaskConical, HelpCircle, Laptop, Lightbulb } from 'lucide-react';
 import {
   PROJECT_FEATURES,
   STUDY_MISSION_URL,
   type FeatureIconName,
 } from '../data/projectData';
-import { ExternalLink } from 'lucide-react';
 
 function FeatureIcon({ name }: { name: FeatureIconName }) {
   const baseClass = 'h-5 w-5';
