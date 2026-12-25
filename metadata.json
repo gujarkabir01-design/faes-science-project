@@ -1,0 +1,6 @@
+{
+  "name": "FAES SCIENCE PROJECT",
+  "description": "Welcome to FAES Science Project – Explore innovative educational projects, learning activities and our digital study platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
